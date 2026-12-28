@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Gabriele Santoro
 
-**Full-Stack & AI Developer** from Salerno, Italy. I design and build web and mobile applications end-to-end, from database architecture and backend APIs to polished interfaces.
+![Full-Stack & AI Developer. Building digital health tools. Local-first AI and native macOS apps.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3A6CF4&width=620&lines=Full-Stack+%26+AI+Developer;Building+digital+health+tools;Local-first+AI+and+native+macOS+apps)
+
+**Full-Stack & AI Developer** from Salerno, Italy. I build web, mobile and desktop applications end-to-end, from database architecture and backend APIs to polished interfaces. Lately that means digital health tools at work, and local-first AI and native macOS apps in the open.
 
 - 💼 Full-Stack & AI Developer at **ASL Salerno**, Telemedicine and Artificial Intelligence unit (UOC Telemedicina e IA)
 - 🎓 Pursuing a Master's in Computer Science (LM-18) at **Università degli Studi di Salerno**
@@ -32,20 +34,29 @@ At ASL Salerno I build digital health tools for the telemedicine unit:
 | Mar 2023 – Jun 2026 | Full-Stack Developer | Considera SRL · Battipaglia |
 | Aug 2022 – Feb 2023 | UX/UI Developer | Postilla SRL · Battipaglia |
 
-## 📦 Selected Work
+## 📦 Open Source
 
-| Project | Description | Stack | Links |
-| --- | --- | --- | --- |
-| **[AudioMaster](https://github.com/GabryeleSantoro/AudioMaster)** | Open-source macOS menu-bar audio control center: per-app volume, equalizer, device switching, Bluetooth battery, routing presets | Swift, SwiftUI, Core Audio | [Demo](https://gabryelesantoro.github.io/AudioMaster/) · [Code](https://github.com/GabryeleSantoro/AudioMaster) |
-| **Donetica** | Fundraising platform adopted by Croce Rossa Italiana, with real-time campaign tracking and donor management | React, PHP, PostgreSQL | — |
-| **Clinicaleye** | P2P telemedicine platform (Bachelor's thesis): secure video consultations, scheduling, medical records | React, PHP, PostgreSQL, WebRTC | — |
-| **[FormulaOne](https://github.com/GabryeleSantoro/formulaone)** | F1 data visualization platform: standings, race results, driver/constructor stats, real-time updates | Next.js, TypeScript, MongoDB, NextAuth, WebSocket | [Code](https://github.com/GabryeleSantoro/formulaone) |
-| **SightFinance** | Personal finance app with open banking and AI insights | Flutter, Next.js, Supabase, TrueLayer, Mistral AI | [Demo](https://sight-finance-web-phi.vercel.app) |
-| **[IRIS](https://github.com/GabryeleSantoro/IRIS)** | Italian real estate analytics dashboard with maps and 10-year ECM price forecasting | R, Shiny, Leaflet, Plotly | [Code](https://github.com/GabryeleSantoro/IRIS) |
-| **WSP** | Water Safety Plan management system for water utilities | React, PHP, PostgreSQL | — |
-| **Fadly** | Video on demand platform with cataloging, auth and streaming | React, PHP, PostgreSQL | — |
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Ibid](https://github.com/GabryeleSantoro/ibid)** (alpha) | Local-first macOS app that answers questions about your documents and cites the exact page. Indexing and search run on your machine | Python, TypeScript, React, Tauri (Rust), RAG |
+| **[Claude Tribunal](https://github.com/GabryeleSantoro/claude-tribunal)** | Claude Code plugin where five adversarial AI personas debate a decision and write a confidence-weighted verdict to disk | Python, Claude Code plugins |
+| **[AudioMaster](https://github.com/GabryeleSantoro/AudioMaster)** · [website](https://gabryelesantoro.github.io/AudioMaster/) | macOS menu-bar audio control center: per-app volume, equalizer, device switching, Bluetooth battery, routing presets | Swift, SwiftUI, Core Audio |
+| **[Heart Risk Advisor](https://github.com/GabryeleSantoro/heart-risk-advisor)** | Educational cardiovascular risk model with SHAP explanations and counterfactual "what-ifs" (not for clinical use) | Python, XGBoost, SHAP, Streamlit |
+| **[IRIS](https://github.com/GabryeleSantoro/IRIS)** | Real estate dashboard for Campania's five provincial capitals: maps, 2010–2024 price history, 10-year ECM forecasts | R, Shiny, Leaflet, Plotly |
+| **[FormulaOne](https://github.com/GabryeleSantoro/formulaone)** | F1 data platform: standings, race results, driver and constructor stats, real-time updates | Next.js, TypeScript, MongoDB, WebSocket |
 
-**Other projects:** [react-review-star](https://github.com/GabryeleSantoro/react-review-star) (React star rating component on npm) · [Telegram Chat Scraper](https://github.com/GabryeleSantoro/Telegram-Chat-Scraper) (async message extraction with Telethon) · [Comun-ity](https://github.com/GabryeleSantoro/Comun-ity) (Smart Community platform) · Don't Let Them Expire! (Android app against food waste)
+**Also:** [react-review-star](https://github.com/GabryeleSantoro/react-review-star) (accessible React star rating component) · [Telegram Chat Scraper](https://github.com/GabryeleSantoro/Telegram-Chat-Scraper) (async message extraction with Telethon) · [Comun-ity](https://github.com/GabryeleSantoro/Comun-ity) (Smart Community platform, university team project)
+
+## 🏗️ Client & Private Work
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **Donetica** | Fundraising platform adopted by Croce Rossa Italiana, with real-time campaign tracking and donor management | React, PHP, PostgreSQL |
+| **Clinicaleye** | P2P telemedicine platform (Bachelor's thesis): secure video consultations, scheduling, medical records | React, PHP, PostgreSQL, WebRTC |
+| **SightFinance** | Personal finance app with open banking, AI receipt scanning and a finance chat assistant | Flutter, Next.js, Supabase, TrueLayer, Mistral AI |
+| **WSP** | Water Safety Plan management system for water utilities | React, PHP, PostgreSQL |
+| **Fadly** | Video on demand platform with cataloging, auth and streaming | React, PHP, PostgreSQL |
+| **Don't Let Them Expire!** | Android app against food waste | Android |
 
 ## 💻 Tech Stack
 
@@ -65,17 +76,22 @@ At ASL Salerno I build digital health tools for the telemedicine unit:
 ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white)
 ![NGINX](https://img.shields.io/badge/NGINX-%23009639.svg?style=flat&logo=nginx&logoColor=white)
 
-**Mobile**
+**Mobile & Desktop**
 ![Kotlin](https://img.shields.io/badge/Kotlin-%230095D5.svg?style=flat&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-%23FA7343.svg?style=flat&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&logo=swift&logoColor=white)
 ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-%233DDC84.svg?style=flat&logo=android&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat&logo=tauri&logoColor=white)
 
 **AI & Data**
 ![LLM](https://img.shields.io/badge/LLM_Integration-412991?style=flat&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-chatbots-orange?style=flat)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6608?style=flat)
+![SHAP](https://img.shields.io/badge/SHAP-7B2FF7?style=flat)
+![Shiny](https://img.shields.io/badge/Shiny-276DC3?style=flat&logo=r&logoColor=white)
 ![Recharts](https://img.shields.io/badge/Recharts-22b5bf?style=flat)
 ![D3.js](https://img.shields.io/badge/d3.js-F9A03C?style=flat&logo=d3.js&logoColor=white)
 
@@ -99,6 +115,31 @@ At ASL Salerno I build digital health tools for the telemedicine unit:
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
 
+## 📊 GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GabryeleSantoro&theme=tokyonight">
+  <img alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GabryeleSantoro&theme=default" width="48%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GabryeleSantoro&theme=tokyonight">
+  <img alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GabryeleSantoro&theme=default" width="48%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=GabryeleSantoro&hide_border=true&theme=tokyo-night">
+  <img alt="Contribution graph for the last month" src="https://github-readme-activity-graph.vercel.app/graph?username=GabryeleSantoro&hide_border=true&theme=minimal" width="98%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabryeleSantoro/GabryeleSantoro/output/snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/GabryeleSantoro/GabryeleSantoro/output/snake.svg" width="98%">
+</picture>
+
+</div>
+
 ## 🎓 Education
 
 - **M.Sc. Computer Science (LM-18)**, Università degli Studi di Salerno · Feb 2024 – Present
@@ -107,7 +148,11 @@ At ASL Salerno I build digital health tools for the telemedicine unit:
 
 ## ⚽ Outside of work
 
-Watching sports, working on side projects, hanging out with friends, and keeping pace with new technologies.
+- 🏎️ **Watching sports**, Formula 1 included: I ended up building [my own F1 data platform](https://github.com/GabryeleSantoro/formulaone)
+- 🛠️ **Side projects** that start as "I wish my Mac did this", like [AudioMaster](https://github.com/GabryeleSantoro/AudioMaster) and [Ibid](https://github.com/GabryeleSantoro/ibid)
+- 🧪 **Trying new tech** early, then turning it into something usable, like [Claude Tribunal](https://github.com/GabryeleSantoro/claude-tribunal)
+- 🍕 **Hanging out with friends**, no laptop allowed
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark)
+
+![Random developer quote](https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark)
